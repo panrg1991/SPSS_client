@@ -1,0 +1,30 @@
+# 示例数据格式说明
+# 药剂名称, 浓度(mg/L), 菌丝生长抑制率(%)
+
+fluopicolide:
+  concentration: [50, 25, 12.5, 6.25]
+  inhibition: [98, 70.15, 33.34, 18.13]
+
+fluazinam:
+  concentration: [50, 25, 12.5, 6.25]
+  inhibition: [40.99, 17.08, 9.44, 3.53]
+
+dimethomorph:
+  concentration: [1, 0.5, 0.25, 0.125]
+  inhibition: [82.95, 21.41, 10.11, 7.0]
+
+metalaxyl:
+  concentration: [20, 30, 40, 50]
+  inhibition: [20.33, 39.49, 61.56, 79.77]
+
+fludioxonil:
+  concentration: [10, 20, 40, 60]
+  inhibition: [6.49, 7.66, 17.73, 27.83]
+
+mandipropamid:
+  concentration: [800, 400, 200, 100, 50]
+  inhibition: [96.11, 69.7, 52.4, 48.73, 29.45]
+
+oxathiapiprolin:
+  concentration: [4.8, 2.4, 1.2, 0.6, 0.3]
+  inhibition: [96.77, 72.17, 54.55, 43.33, 36.44]
